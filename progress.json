@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:31:17.353Z",
+  "generated_at": "2026-12-06T12:37:51.393Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -825,6 +825,19 @@
       "path": "intuition/line-of-best-fit-through-the-cloud",
       "first_solved_at": "2026-12-06T12:31:15.618Z",
       "last_pushed_at": "2026-12-06T12:31:15.618Z",
+      "language": "python",
+      "lines": 4
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-06T12:37:49.912Z",
+      "last_pushed_at": "2026-12-06T12:37:49.912Z",
       "language": "python",
       "lines": 4
     }
