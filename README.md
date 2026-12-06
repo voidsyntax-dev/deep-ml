@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 38 problems · 0 labs · 9 math · 12 intuition
+**60** solved · 38 problems · 0 labs · 9 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -78,6 +78,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-06 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-06 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-06 | [solution](intuition/shared-interests-shared-interests) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-06 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-06 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-06 | [solution](intuition/who-did-better-who-did-better) |
