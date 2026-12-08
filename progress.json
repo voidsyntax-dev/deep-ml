@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:17:58.203Z",
+  "generated_at": "2026-12-08T11:53:37.341Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1010,6 +1010,19 @@
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2026-12-07T10:17:58.297Z",
       "last_pushed_at": "2026-12-07T10:17:58.297Z"
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-08T11:53:38.063Z",
+      "last_pushed_at": "2026-12-08T11:53:38.063Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
